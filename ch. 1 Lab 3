@@ -1,0 +1,17 @@
+# Print the words Hello World to the screen (console)
+print("Hello World")
+# Print the value of 3+4
+x = 3 + 5
+print(x)
+# Print the words Hello and World on separate lines
+print("Hello\n World")
+# Greet yourself and print your name instead of World
+name = Input("Enter your name: ")
+print("Hello" + name)
+# Print the word Hello vertically
+print("H\n e\n l \n l\n o\n")
+# What is the result of the following statements
+# print("My lucky number is");
+# print(3 +4+5)
+y = 3 + 4 + 5
+print("My lucky number is" + y)
